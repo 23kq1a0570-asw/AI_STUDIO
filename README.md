@@ -279,9 +279,9 @@ This project is licensed under the MIT License.
 
 # 👨‍💻 Author
 
-**Lakshman Ulli**
+**Aswini**
 
-* GitHub: https://github.com/lakshmanulli
+* GitHub: https://github.com/23kq1a0570-asw
 * LinkedIn: Add your LinkedIn profile here
 
 ---
